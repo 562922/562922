@@ -7,8 +7,13 @@ const README_PATH = "README.md";
 const START_MARKER = "<!--START_SECTION:projects-->";
 const END_MARKER = "<!--END_SECTION:projects-->";
 
-// Repos to always skip (e.g. this profile repo itself).
-const EXCLUDE = new Set([USERNAME.toLowerCase()]);
+// Leave the profile, curated examples, and coursework out of this list.
+const EXCLUDE = new Set([
+  USERNAME.toLowerCase(),
+  "dndcharactercreator",
+  "animegame",
+  "ib-bio-ia-sim",
+]);
 
 const CACHE_PATH = "scripts/description-cache.json";
 
@@ -57,7 +62,7 @@ async function fetchRepos() {
   const repos = await res.json();
 
   return repos
-    .filter((r) => !r.fork && !r.private && !EXCLUDE.has(r.name.toLowerCase()))
+    .filter((r) => !r.fork && !r.private && r.size > 0 && !EXCLUDE.has(r.name.toLowerCase()))
     .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at));
 }
 
