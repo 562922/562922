@@ -70,6 +70,12 @@ I pick up new tech quickly and apply the right tool to each problem.
 ## Project showcase
 
 <!--START_SECTION:projects-->
+**[DnDCharacterCreator](https://github.com/562922/DnDCharacterCreator)**  
+`JavaScript`  
+DnD Character Creator
+
+---
+
 **[OpenWeb-Angel](https://github.com/562922/OpenWeb-Angel)**  
 Self-hosted AI
 
@@ -89,12 +95,6 @@ AnimeGame is an original, sourceinspired RPG vertical slice. The playable client
 **[Solarr](https://github.com/562922/Solarr)**  
 `Python`  
 Seerr, Radarr, Sonarr, Lidarr, and Gamearr replacement for a simplified -arr stack. Best for small scale servers.
-
----
-
-**[DnDCharacterCreator](https://github.com/562922/DnDCharacterCreator)**  
-`JavaScript`  
-DnD Character Creator
 
 ---
 
